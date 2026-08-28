@@ -1,0 +1,188 @@
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+
+    font-family: Arial, sans-serif;
+
+    background-color: #f2f2f2;
+}
+
+
+/* khung chính */
+.container {
+    width: 600px;
+
+    margin: 50px auto;
+    padding: 30px;
+
+    background-color: white;
+
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+
+
+/* tiêu đề */
+.container h1 {
+    text-align: center;
+
+    margin-bottom: 30px;
+
+    color: #333;
+}
+
+
+/* từng dòng input */
+#input {
+    margin-bottom: 20px;
+}
+
+
+/* hàng */
+.row {
+    display: flex;
+    align-items: center;
+
+    margin-bottom: 15px;
+}
+
+
+/* label */
+span {
+    display: inline-block;
+
+    width: 120px;
+
+    font-weight: bold;
+}
+
+
+/* input Semester */
+#text1,
+#text2,
+#result {
+    width: 350px;
+
+    padding: 10px;
+
+    border: 1px solid #aaa;
+    border-radius: 5px;
+
+    font-size: 16px;
+}
+
+
+/* khi click vào input */
+#text1:focus,
+#text2:focus {
+    outline: none;
+
+    border-color: blue;
+}
+
+
+/* select Year */
+#select {
+    width: 80px !important;
+
+    padding: 8px;
+
+    border: 1px solid #aaa;
+    border-radius: 5px;
+
+    font-size: 16px;
+
+    color: red;
+}
+
+
+/* result */
+#result {
+    background-color: #eee;
+
+    color: black;
+
+    font-weight: bold;
+}
+
+
+/* dòng kết quả học lực */
+#display {
+    text-align: center;
+
+    font-size: 22px;
+    font-weight: bold;
+
+    min-height: 30px;
+}
+
+
+/* các cột */
+.col-sm-2 {
+    display: inline-block;
+}
+
+.col-sm2 {
+    display: inline-block;
+}
+
+.col-sm-10 {
+    display: inline-block;
+}
+
+.col-sm-4 {
+    display: inline-block;
+}
+
+.col-sm-8 {
+    display: inline-block;
+}
+
+
+/* button chung */
+#ok,
+#cancel {
+    width: 100px;
+
+    padding: 10px;
+
+    border: none;
+    border-radius: 5px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    margin-right: 10px;
+}
+
+
+/* nút OK */
+#ok {
+    background-color: green;
+    color: white;
+}
+
+
+/* nút CANCEL */
+#cancel {
+    background-color: red;
+    color: white;
+}
+
+
+/* hover */
+#ok:hover {
+    background-color: darkgreen;
+}
+
+#cancel:hover {
+    background-color: darkred;
+}
