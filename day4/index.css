@@ -1,0 +1,190 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    background-color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header & Navbar */
+.navbar {
+    padding: 15px 0;
+    border-bottom: 1px solid #eaeaea;
+    background-color: #fff !important;
+}
+
+.navbar-brand {
+    font-size: 22px;
+    color: #222 !important;
+    font-weight: bold;
+}
+
+.nav-link {
+    font-size: 17px;
+    color: #555 !important;
+    padding: 6px 12px !important;
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+    color: #a83232 !important;
+}
+
+.nav-link.active-link {
+    color: #a83232 !important;
+    border-bottom: 2px solid #a83232;
+    font-weight: bold;
+}
+
+/* Search Form on Navbar */
+.search-box {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.search-input {
+    border: 1px solid #d0d0d0;
+    border-radius: 4px;
+    padding: 5px 12px;
+    font-size: 14px;
+    width: 170px;
+    margin-bottom: 6px;
+    outline: none;
+    color: #444;
+}
+
+.search-input:focus {
+    border-color: #a83232;
+}
+
+.search-btn {
+    border: 1px solid #a83232;
+    background: transparent;
+    color: #a83232;
+    padding: 3px 14px;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.search-btn:hover {
+    background: #a83232;
+    color: #fff;
+}
+
+/* Section Titles */
+.title-women {
+    color: #a83232;
+    font-family: 'Times New Roman', Times, serif;
+    text-transform: uppercase;
+    text-align: center;
+    font-size: 40px;
+    font-weight: normal;
+    margin: 40px 0 35px;
+    letter-spacing: 0.5px;
+}
+
+.title-men {
+    color: #222;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: uppercase;
+    text-align: left;
+    font-size: 28px;
+    font-weight: bold;
+    margin: 50px 0 25px;
+}
+
+/* Cards */
+.card {
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    background-color: #fff;
+    transition: box-shadow 0.25s ease;
+}
+
+.card:hover {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.card-img-top {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-top-left-radius: 3px;
+    border-top-right-radius: 3px;
+}
+
+.card-body {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-title {
+    font-size: 16px;
+    font-weight: normal;
+    color: #333;
+    margin-bottom: 12px;
+    min-height: 48px;
+    line-height: 1.4;
+}
+
+.card-price {
+    font-size: 16px;
+    margin-bottom: 18px;
+}
+
+.price-current {
+    color: #222;
+    font-weight: 500;
+}
+
+.price-old {
+    color: #888;
+    margin-left: 14px;
+    font-size: 15px;
+    text-decoration: line-through;
+}
+
+/* Order Buttons */
+.btn-buy-women {
+    background-color: #d9383a;
+    border: none;
+    color: #fff;
+    padding: 8px 24px;
+    font-size: 15px;
+    border-radius: 4px;
+    align-self: flex-start;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    text-decoration: none;
+}
+
+.btn-buy-women:hover {
+    background-color: #b8292b;
+    color: #fff;
+}
+
+.btn-buy-men {
+    background-color: #007bff;
+    border: none;
+    color: #fff;
+    padding: 8px 24px;
+    font-size: 15px;
+    border-radius: 4px;
+    align-self: flex-start;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    text-decoration: none;
+}
+
+.btn-buy-men:hover {
+    background-color: #0056b3;
+    color: #fff;
+}
