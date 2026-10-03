@@ -1,0 +1,14 @@
+<section class="container beta-products-list space-top-none">
+  <h2>New Products</h2>
+  <div class="beta-products-details">
+    <p class="pull-left"><%= products.length %> sản phẩm</p>
+    <div class="clearfix"></div>
+  </div>
+  <div class="row">
+    <% products.forEach(product => { %>
+      <div class="col-sm-3 col-xs-6">
+        <%- include('partials/product-card', { product }) %>
+      </div>
+    <% }) %>
+  </div>
+</section>

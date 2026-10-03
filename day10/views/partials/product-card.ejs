@@ -1,0 +1,17 @@
+<div class="product single-item">
+  <% if (product.tag) { %>
+    <span class="tag"><%= product.tag %></span>
+  <% } %>
+  <div class="single-item-header">
+    <a href="#"><img src="<%= product.image || '/image/product/Fruit-Cake.jpg' %>" alt="<%= product.name %>"></a>
+  </div>
+  <div class="single-item-body">
+    <h3 class="single-item-title"><%= product.name %></h3>
+    <p class="single-item-price">
+      <%= (typeof product.price === 'number' && product.price > 1000) ? product.price.toLocaleString('vi-VN') + ' đ' : '$' + product.price %>
+    </p>
+  </div>
+  <div class="single-item-caption">
+    <button class="beta-btn primary">Buy now</button>
+  </div>
+</div>
